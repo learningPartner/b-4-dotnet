@@ -1,0 +1,5 @@
+C:\Users\chetan\Desktop\sample.exe
+C:\Users\chetan\Desktop\sample.dll
+C:\Users\chetan\Desktop\sample.deps.json
+C:\Users\chetan\Desktop\sample.runtimeconfig.json
+C:\Users\chetan\Desktop\sample.pdb

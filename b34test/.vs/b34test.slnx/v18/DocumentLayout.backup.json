@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Batches\\Dot Net b-3\\b34test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|d:\\batches\\dot net b-3\\b34test\\b34test\\controllers\\storedprocedurecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|solutionrelative:b34test\\controllers\\storedprocedurecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|d:\\batches\\dot net b-3\\b34test\\b34test\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|solutionrelative:b34test\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|d:\\batches\\dot net b-3\\b34test\\b34test\\model\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|solutionrelative:b34test\\model\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|d:\\batches\\dot net b-3\\b34test\\b34test\\model\\productmastemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|solutionrelative:b34test\\model\\productmastemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|d:\\batches\\dot net b-3\\b34test\\b34test\\model\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|solutionrelative:b34test\\model\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|d:\\batches\\dot net b-3\\b34test\\b34test\\model\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|solutionrelative:b34test\\model\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|d:\\batches\\dot net b-3\\b34test\\b34test\\model\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|solutionrelative:b34test\\model\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|d:\\batches\\dot net b-3\\b34test\\b34test\\controllers\\employeemastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|solutionrelative:b34test\\controllers\\employeemastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|d:\\batches\\dot net b-3\\b34test\\b34test\\controllers\\userauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27BCE556-9671-6F97-8F78-7FBCB1E84DE8}|b34test\\b34test.csproj|solutionrelative:b34test\\controllers\\userauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerModel.cs",
+              "DocumentMoniker": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Model\\CustomerModel.cs",
+              "RelativeDocumentMoniker": "b34test\\Model\\CustomerModel.cs",
+              "ToolTip": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Model\\CustomerModel.cs",
+              "RelativeToolTip": "b34test\\Model\\CustomerModel.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T15:45:17.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Model\\ProductModel.cs",
+              "RelativeDocumentMoniker": "b34test\\Model\\ProductModel.cs",
+              "ToolTip": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Model\\ProductModel.cs",
+              "RelativeToolTip": "b34test\\Model\\ProductModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T15:45:09.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductMasteModel.cs",
+              "DocumentMoniker": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Model\\ProductMasteModel.cs",
+              "RelativeDocumentMoniker": "b34test\\Model\\ProductMasteModel.cs",
+              "ToolTip": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Model\\ProductMasteModel.cs",
+              "RelativeToolTip": "b34test\\Model\\ProductMasteModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T15:45:07.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "b34test\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "b34test\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T15:37:53.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "storedProcedureController.cs",
+              "DocumentMoniker": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Controllers\\storedProcedureController.cs",
+              "RelativeDocumentMoniker": "b34test\\Controllers\\storedProcedureController.cs",
+              "ToolTip": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Controllers\\storedProcedureController.cs",
+              "RelativeToolTip": "b34test\\Controllers\\storedProcedureController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T15:37:44.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeDbContext.cs",
+              "DocumentMoniker": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Model\\EmployeeDbContext.cs",
+              "RelativeDocumentMoniker": "b34test\\Model\\EmployeeDbContext.cs",
+              "ToolTip": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Model\\EmployeeDbContext.cs",
+              "RelativeToolTip": "b34test\\Model\\EmployeeDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T15:36:50.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Model\\Dashboard.cs",
+              "RelativeDocumentMoniker": "b34test\\Model\\Dashboard.cs",
+              "ToolTip": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Model\\Dashboard.cs",
+              "RelativeToolTip": "b34test\\Model\\Dashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T15:36:13.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeMasterController.cs",
+              "DocumentMoniker": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Controllers\\EmployeeMasterController.cs",
+              "RelativeDocumentMoniker": "b34test\\Controllers\\EmployeeMasterController.cs",
+              "ToolTip": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Controllers\\EmployeeMasterController.cs",
+              "RelativeToolTip": "b34test\\Controllers\\EmployeeMasterController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T15:29:30.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserAuthController.cs",
+              "DocumentMoniker": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Controllers\\UserAuthController.cs",
+              "RelativeDocumentMoniker": "b34test\\Controllers\\UserAuthController.cs",
+              "ToolTip": "D:\\Batches\\Dot Net b-3\\b34test\\b34test\\Controllers\\UserAuthController.cs",
+              "RelativeToolTip": "b34test\\Controllers\\UserAuthController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAD4v0AAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T15:50:13.573Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

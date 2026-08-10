@@ -1,0 +1,6 @@
+@b34test_HostAddress = http://localhost:5009
+
+GET {{b34test_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

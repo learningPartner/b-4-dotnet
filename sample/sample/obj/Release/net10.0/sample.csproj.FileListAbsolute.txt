@@ -1,0 +1,14 @@
+D:\Batches\Dot Net b-3\sample\sample\bin\Release\net10.0\sample.exe
+D:\Batches\Dot Net b-3\sample\sample\bin\Release\net10.0\sample.deps.json
+D:\Batches\Dot Net b-3\sample\sample\bin\Release\net10.0\sample.runtimeconfig.json
+D:\Batches\Dot Net b-3\sample\sample\bin\Release\net10.0\sample.dll
+D:\Batches\Dot Net b-3\sample\sample\bin\Release\net10.0\sample.pdb
+D:\Batches\Dot Net b-3\sample\sample\obj\Release\net10.0\sample.GeneratedMSBuildEditorConfig.editorconfig
+D:\Batches\Dot Net b-3\sample\sample\obj\Release\net10.0\sample.AssemblyInfoInputs.cache
+D:\Batches\Dot Net b-3\sample\sample\obj\Release\net10.0\sample.AssemblyInfo.cs
+D:\Batches\Dot Net b-3\sample\sample\obj\Release\net10.0\sample.csproj.CoreCompileInputs.cache
+D:\Batches\Dot Net b-3\sample\sample\obj\Release\net10.0\sample.dll
+D:\Batches\Dot Net b-3\sample\sample\obj\Release\net10.0\refint\sample.dll
+D:\Batches\Dot Net b-3\sample\sample\obj\Release\net10.0\sample.pdb
+D:\Batches\Dot Net b-3\sample\sample\obj\Release\net10.0\sample.genruntimeconfig.cache
+D:\Batches\Dot Net b-3\sample\sample\obj\Release\net10.0\ref\sample.dll
